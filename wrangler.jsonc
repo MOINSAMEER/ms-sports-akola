@@ -2,6 +2,7 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "ms-sports-akola",
   "main": ".open-next/worker.js",
+  "keep_vars": true,
   "upload_source_maps": true,
   "compatibility_date": "2026-12-02",
   "compatibility_flags": ["nodejs_compat"],
